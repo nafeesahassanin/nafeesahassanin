@@ -1,6 +1,28 @@
 # 💫 About Me:
-I'm an Applied and Computational Mathematics major at the University of Southern California.<br>I'm currently working on a Value at Risk (VaR) model in Python comparing historical and <br>Monte Carlo simulation methods on real stock market data — exploring how distributional assumptions affect tail risk estimates.<br>I'm looking to collaborate on quantitative finance projects, financial modeling, data analysis, <br>or anything that sits at the intersection of applied mathematics and real-world data problems.<br>I'm looking for help with expanding my VaR model to incorporate fat-tailed distributions <br>and multi-asset portfolio analysis.<br>I'm currently learning linear Algebra, Probability Modeling, Python, and C++.<br>I'm building toward quantitative finance research and USC's MsFE program.
+I'm a sophomore studying Applied and Computational Mathematics at 
+the University of Southern California, building toward a career in 
+quantitative finance and USC's MsFE program through the Progressive 
+Degree Program.
 
+I've built two quantitative finance projects:
+
+- **Value at Risk (VaR) Model** — compares Historical, Monte Carlo, 
+  Parametric, and T-Distribution methods across Apple, Tesla, and 
+  JPMorgan using 1,002 days of real market data, with in-sample and 
+  out-of-sample backtesting, stress testing, and distribution analysis
+
+- **Predictive Credit Risk Engine** — implements and extends the 
+  Altman Z-Score model across five manufacturing companies using a 
+  normalized SQLite database, logistic distress probability 
+  transformation, and 10,000-scenario Monte Carlo macro stress 
+  simulations
+
+I'm currently learning Linear Algebra, Foundations of Probability 
+Modeling, and Applied Python, and working toward C++.
+
+I'm open to collaborating on quantitative finance projects, financial 
+modeling, risk analysis, or anything at the intersection of applied 
+mathematics and real financial data.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nafeesa-hassanin) 
