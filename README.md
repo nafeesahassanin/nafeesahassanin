@@ -1,8 +1,7 @@
 # 💫 About Me:
-I'm a sophomore studying Applied and Computational Mathematics at 
+I'm a sophomore studying Applied and Computational Mathematics and Business Finance at 
 the University of Southern California, building toward a career in 
-quantitative finance and USC's MsFE program through the Progressive 
-Degree Program.
+quantitative finance.
 
 I've built two quantitative finance projects:
 
